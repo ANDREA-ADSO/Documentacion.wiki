@@ -50,42 +50,48 @@ Cuarta actividad presentada en formato HTML, posiblemente con ejemplos práctico
 ## Checklist de Calidad
 
 **Archivo:** [`checklistdecalidad.md`](checklistdecalidad.md)  
-Lista de verificación para asegurar el cumplimiento de los estándares de calidad en el proyecto.
+Lista de verificación para asegurar el cumplimiento de los estándares de calidad en el proyecto.  
+[Ver documento](https://docs.google.com/document/d/18L2NqepmVCXkoWsp10CQe9U152NZ4pKji6zDcny259c/edit?usp=sharing)
 
 ---
 
 ## Informe de Testing
 
 **Archivo:** [`informedetesting.md`](informedetesting.md)  
-Resultados de las pruebas realizadas, incluyendo casos de prueba, resultados y conclusiones.
+Resultados de las pruebas realizadas, incluyendo casos de prueba, resultados y conclusiones.  
+[Ver documento](https://docs.google.com/document/d/1TuGGtkKd1srBIjEJL5JQWgIi7x79GwuL4kkQaUEUcaQ/edit?usp=drive_link)
 
 ---
 
 ## Plan de Garantía
 
 **Archivo:** [`plandegarantia.md`](plandegarantia.md)  
-Estrategias y acciones para garantizar el correcto funcionamiento del producto.
+Estrategias y acciones para garantizar el correcto funcionamiento del producto.  
+[Ver documento](https://docs.google.com/document/d/18L2NqepmVCXkoWsp10CQe9U152NZ4pKji6zDcny259c/edit?usp=drive_link)
 
 ---
 
 ## Plan de Garantía de Calidad
 
 **Archivo:** [`plandegarantiadecalidad.md`](plandegarantiadecalidad.md)  
-Planificación de actividades y controles para asegurar la calidad durante todo el ciclo de vida del proyecto.
+Planificación de actividades y controles para asegurar la calidad durante todo el ciclo de vida del proyecto.  
+[Ver documento](https://docs.google.com/document/d/18L2NqepmVCXkoWsp10CQe9U152NZ4pKji6zDcny259c/edit?usp=sharing)
 
 ---
 
 ## Reporte de Defectos
 
-**Archivo:** [`reportededefectos.md`](./reportededefectos.md)  
-Registro de los defectos encontrados, su estado y acciones tomadas para su resolución.
+**Archivo:** [`reportededefectos.md`](reportededefectos.md)  
+Registro de los defectos encontrados, su estado y acciones tomadas para su resolución.  
+[Ver documento](https://docs.google.com/document/d/1USpMjM0Rit-1LqhC5hJJvU5Tj2IDyd6XLBMBWfhjV24/edit?usp=sharing)
 
 ---
 
 ## Retrospectiva de Calidad
 
-**Archivo:** [`retrospectativadecalidad.md`](./retrospectativadecalidad.md)  
-Análisis retrospectivo sobre la gestión de la calidad, identificando aciertos y oportunidades de mejora.
+**Archivo:** [`retrospectativadecalidad.md`](retrospectativadecalidad.md)  
+Análisis retrospectivo sobre la gestión de la calidad, identificando aciertos y oportunidades de mejora.  
+[Ver documento](https://docs.google.com/document/d/1EnVdxqrnovogbgLC7c0LIIsjtM9irh8Lzm0MRFBBSTc/edit?usp=drive_link)
 
 ---
 
