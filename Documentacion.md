@@ -77,7 +77,7 @@ Planificación de actividades y controles para asegurar la calidad durante todo 
 
 ## Reporte de Defectos
 
-**Archivo:** [`./reportededefectos.md`](reportededefectos.md)  
+**Archivo:** [`reportededefectos.md`](./reportededefectos.md)  
 Registro de los defectos encontrados, su estado y acciones tomadas para su resolución.
 
 ---
