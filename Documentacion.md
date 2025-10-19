@@ -84,7 +84,7 @@ Registro de los defectos encontrados, su estado y acciones tomadas para su resol
 
 ## Retrospectiva de Calidad
 
-**Archivo:** [`retrospectativadecalidad.md`](retrospectativadecalidad.md)  
+**Archivo:** [`retrospectativadecalidad.md`](./retrospectativadecalidad.md)  
 Análisis retrospectivo sobre la gestión de la calidad, identificando aciertos y oportunidades de mejora.
 
 ---
