@@ -10,7 +10,7 @@ Evaluar y documentar el estado actual del software, la infraestructura y los pro
 
 ---
 
-## 1️⃣ Información General del Software Actual
+## 1. Información General del Software Actual
 
 Esta sección documenta los detalles fundamentales del sistema existente.
 
@@ -28,11 +28,9 @@ Esta sección documenta los detalles fundamentales del sistema existente.
 
 ---
 
-## 2️⃣ Infraestructura y Entorno Técnico
+## 2. Infraestructura y Entorno Técnico
 
 Esta sección documenta el entorno actual donde se ejecuta el sistema de agendamiento de MEGALAVADO SAS.
-
----
 
 ## Servidor (Sistema Operativo)
 
@@ -50,8 +48,6 @@ Esta sección documenta el entorno actual donde se ejecuta el sistema de agendam
 - Plan de migración: Actualización a **Linux 22.04 LTS** programada para **octubre 2025**
 - Disponibilidad estimada: **99.9% uptime**
 
----
-
 ## Base de Datos (SGBD)
 
 | **Componente** | **Detalles Técnicos Actuales** |
@@ -68,7 +64,6 @@ Esta sección documenta el entorno actual donde se ejecuta el sistema de agendam
 - Replicación: **3 nodos en diferentes zonas de disponibilidad**
 - Seguridad: **Encriptación en reposo y en tránsito**
 
----
 
 ##  Integraciones / Interfaces
 
@@ -81,7 +76,6 @@ Esta sección documenta el entorno actual donde se ejecuta el sistema de agendam
 | Latencia Promedio | < 200 ms |
 | Disponibilidad APIs | 99.95% |
 
----
 
 ## Copia de Seguridad (Backup)
 
@@ -98,7 +92,6 @@ Esta sección documenta el entorno actual donde se ejecuta el sistema de agendam
 | Encriptación | AES-256 |
 | Pruebas de Restauración | Mensuales |
 
----
 
 ## Hardware de Usuario Final - Web
 
@@ -116,8 +109,6 @@ Esta sección documenta el entorno actual donde se ejecuta el sistema de agendam
 
 **Restricciones Conocidas:**
 - No compatible con **Internet Explorer**
-
----
 
 ## Hardware de Usuario Final - Móvil
 
@@ -137,8 +128,6 @@ Esta sección documenta el entorno actual donde se ejecuta el sistema de agendam
 
 Esta sección describe los módulos funcionales clave del sistema de agendamiento de MEGALAVADO SAS, incluyendo personalizaciones específicas para la operación del negocio.
 
----
-
 ## Módulo 1: Gestión de Usuarios y Acceso
 
 **Funcionalidades Críticas:**
@@ -147,8 +136,6 @@ Esta sección describe los módulos funcionales clave del sistema de agendamient
 - Cambio de contraseña automatizada
 - Perfiles de usuario: Cliente, Técnico, Administrador
 - Verificación en dos pasos (2FA) opcional
-
----
 
 ## Módulo 2: Gestión de Agendamiento
 
@@ -159,8 +146,6 @@ Esta sección describe los módulos funcionales clave del sistema de agendamient
 - Reprogramación simplificada en 1 clic
 - Detección automática de conflictos de horario
 
----
-
 ## Módulo 3: Catálogo y Solicitud de Servicios
 
 **Funcionalidades Críticas:**
@@ -169,8 +154,6 @@ Esta sección describe los módulos funcionales clave del sistema de agendamient
 - Galería de imágenes de referencia por servicio
 - Presupuestos automáticos instantáneos
 - Historial de servicios anteriores
-
----
 
 ## Módulo 4: Gestión de Operarios/Técnicos
 
@@ -181,8 +164,6 @@ Esta sección describe los módulos funcionales clave del sistema de agendamient
 - Notificaciones push a técnicos asignados
 - Optimización de rutas entre citas
 
----
-
 ## Módulo 5: Sistema de Calificaciones
 
 **Funcionalidades Críticas:**
@@ -190,8 +171,6 @@ Esta sección describe los módulos funcionales clave del sistema de agendamient
 - Sistema de estrellas (1 a 5) con comentarios
 - Respuesta a comentarios por parte de administradores
 - Reportes de calidad de servicio
-
----
 
 ## Módulo 6: Panel de Administración
 
@@ -202,8 +181,6 @@ Esta sección describe los módulos funcionales clave del sistema de agendamient
 - Control de inventario de productos de limpieza
 - Monitoreo en tiempo real de servicios activos
 
----
-
 ## Módulo 7: Sistema de Pagos
 
 **Funcionalidades Críticas:**
@@ -212,11 +189,11 @@ Esta sección describe los módulos funcionales clave del sistema de agendamient
 - Historial completo de transacciones
 - Conciliación automática con contabilidad
 
+---
+
 ## Personalizaciones y Desarrollos a Medida
 
 Esta sección documenta los desarrollos específicos implementados en el sistema de MEGALAVADO SAS para mejorar la operación, experiencia del usuario y eficiencia técnica.
-
----
 
 ## Personalización 1: Asignación Inteligente de Técnicos
 
@@ -239,8 +216,6 @@ Sistema que asigna automáticamente técnicos basado en:
 - Incremento del 25% en costos de combustible
 - Disminución del 15% en servicios completados por día
 
----
-
 ## Personalización 2: Sistema de Cálculo de Precios Dinámicos
 
 **Descripción:**  
@@ -262,8 +237,6 @@ Calculadora inteligente que ajusta precios según:
 - Dificultad para competir en precios
 - Incremento del 35% en reclamos por diferencias de precio
 
----
-
 ## Personalización 3: Flujo Automatizado de Calificación Post-Servicio
 
 **Descripción:**  
@@ -280,8 +253,6 @@ Sistema que envía solicitud automática de calificación 2 horas después del s
 - Pérdida de insights para mejora continua
 - Dificultad para medir desempeño técnico
 - Reputación online estancada
-
----
 
 ## Personalización 4: Integración de Control de Inventario
 
@@ -300,7 +271,6 @@ Sistema que monitorea el consumo de productos de limpieza y genera alertas de re
 - Dificultad en trazabilidad de costos
 - Inventario obsoleto no detectado
 
----
 
 ## Personalización 5: Modo Offline para Operación en Campo
 
@@ -318,8 +288,6 @@ Funcionalidad que permite a técnicos registrar servicios, tomar evidencias foto
 - Retrasos en registro de servicios
 - Frustración de técnicos
 - Datos inconsistentes por sincronización manual
-
----
 
 ## Personalización 6: Dashboard de Métricas en Tiempo Real
 
@@ -342,13 +310,13 @@ Panel de control personalizado que muestra KPIs críticos:
 - Pérdida de oportunidades de optimización
 - Dificultad para medir performance
 - Incremento del 25% en tiempo de análisis manual
-## 4. Usuarios y Procesos de Negocio
-
-Evaluación del uso, conocimiento del sistema y dependencia de los procesos operativos en MEGALAVADO SAS.
 
 ---
 
-##  Número Total de Usuarios
+## 4. Usuarios y Procesos de Negocio
+
+Evaluación del uso, conocimiento del sistema y dependencia de los procesos operativos en MEGALAVADO SAS.
+###  Número Total de Usuarios
 
 - **Total registrados:** 20  
   - 10 clientes activos  
@@ -360,8 +328,6 @@ Evaluación del uso, conocimiento del sistema y dependencia de los procesos oper
 - Hora pico: 45–60 usuarios simultáneos
 - Promedio diario: 10–15 usuarios simultáneos
 - Fin de semana: 15–20 usuarios simultáneos
-
----
 
 ## Nivel de Satisfacción del Usuario
 
@@ -378,8 +344,6 @@ Evaluación del uso, conocimiento del sistema y dependencia de los procesos oper
 - No se acepta efectivo en algunas zonas
 - Soporte telefónico limitado (8am–6pm)
 
----
-
 ## Conocimiento del Proceso
 
 - 92% de usuarios sigue los flujos establecidos
@@ -394,8 +358,6 @@ Evaluación del uso, conocimiento del sistema y dependencia de los procesos oper
 - Técnicos registran servicios en lote al final del día
 - Clientes reutilizan direcciones guardadas sin verificar
 - Administradores exportan datos para análisis en Excel
-
----
 
 ## Flujo de Trabajo Actual
 
@@ -415,7 +377,6 @@ Evaluación del uso, conocimiento del sistema y dependencia de los procesos oper
 **Áreas de Mejora:**
 - Mayor flexibilidad en cancelaciones de última hora
 - Opciones de pago adicionales para empresas
-
 ---
 
 ## Resistencia al Cambio Esperada
@@ -438,7 +399,6 @@ Evaluación del uso, conocimiento del sistema y dependencia de los procesos oper
 - 100% de técnicos utilizando app móvil diariamente
 - Reducción del 80% en quejas por usabilidad
 
----
 
 ## 📊 Métricas de Transformación Digital
 
@@ -450,11 +410,10 @@ Evaluación del uso, conocimiento del sistema y dependencia de los procesos oper
 | Retención de Clientes    | 75%       | 85%       | 17% más retención        |
 | Reducción de Errores     | 20%       | 1%        | 95% menos errores        |
 
+
 ## 5. Riesgos y Conclusiones Preliminares
 
----
-
-## A. Riesgos Identificados
+### A. Riesgos Identificados
 
 ###  Riesgo Técnico
 **Dependencia crítica de APIs externas y fin de soporte de infraestructura:**
@@ -483,15 +442,11 @@ Evaluación del uso, conocimiento del sistema y dependencia de los procesos oper
 - 5% de errores no detectados automáticamente.
 - Equipo de soporte técnico limitado (2 personas para atención 24/7).
 
----
-
 ## B. Conclusiones y Recomendaciones
 
 ### Estado General
 **SISTEMA ROBUSTO Y ESCALABLE CON RIESGOS CONTROLADOS**  
 El sistema actual demuestra alta efectividad con métricas positivas en todos los indicadores clave. Sin embargo, requiere atención inmediata en aspectos de escalabilidad, redundancia y transferencia de conocimiento para garantizar crecimiento sostenido.
-
----
 
 ### Recomendación Clave: PRIORIDAD ALTA (Ejecución Inmediata - 30 días)
 
@@ -505,7 +460,6 @@ El sistema actual demuestra alta efectividad con métricas positivas en todos lo
 - Desarrollar mapas estáticos alternativos a Google Maps.
 - Habilitar pagos offline con validación posterior.
 
----
 
 ### PRIORIDAD MEDIA (Ejecución 60–90 días)
 
@@ -519,7 +473,6 @@ El sistema actual demuestra alta efectividad con métricas positivas en todos lo
 - Implementar backup en tiempo real para transacciones.
 - Establecer monitoreo proactivo 24/7.
 
----
 
 ### PRIORIDAD BAJA (Ejecución 120+ días)
 
@@ -527,8 +480,6 @@ El sistema actual demuestra alta efectividad con métricas positivas en todos lo
 - Desarrollo de app nativa para técnicos.
 - Migración a PostgreSQL para transacciones financieras.
 - Sistema de inteligencia artificial para predicción de demanda.
-
----
 
 ## Datos Críticos a Preservar/Migrar
 
@@ -568,7 +519,6 @@ El sistema actual demuestra alta efectividad con métricas positivas en todos lo
 - Implementación de sistema de cache.
 - Establecimiento de monitoreo proactivo.
 
----
 
 ## Conclusión Final
 
