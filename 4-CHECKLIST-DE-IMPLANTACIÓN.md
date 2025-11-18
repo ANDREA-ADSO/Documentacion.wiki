@@ -49,15 +49,15 @@ Esta sección verifica que el entorno técnico esté listo y configurado correct
 ###  Configuración de Red (I.5)
 
 - **VLAN:** 110 - Sistema Lavandería  
-- **IP Range:** 192.168.110.0/24  
+- **IP Range:** 10.1.195.765375 
 - **Firewall Rules:** 15 reglas específicas  
 - **QoS:** Prioridad alta para tráfico del sistema  
 - **Monitorización 
 
 ### ESTADO GENERAL DE INFRAESTRUCTURA
 
-- ✅ **COMPLETADO:** 5 de 6 tareas (83%)  
-- 🟡 **PENDIENTE:** 1 tarea (17%) - No crítica  
+- ✅ **COMPLETADO:** 11 de 25 tareas (35%)  
+- 🟡 **PENDIENTE:** 1 tarea (5%) - No crítica  
 - 🔴 **BLOQUEANTES:** 0 tareas
 
 ### Próximos Pasos
@@ -80,12 +80,12 @@ Verificar que el sistema cumple con las especificaciones de negocio y que todas 
 
 | ID   | Tarea de Verificación | Responsable | Fecha Límite | Observaciones | Completado |
 |------|------------------------|-------------|---------------|----------------|-------------|
-| II.1 | Se han configurado todos los parámetros y catálogos maestros del sistema. | Consultor Funcional - Yeison Gonzales | 05-11-2025 | - 18 catálogos maestros configurados  <br> - 45 tipos de lavado y planchado parametrizados  <br> - 125 productos de lavandería cargados  <br> - Matriz de precios por tipo de cliente actualizada | **Sí** |
-| II.2 | Todos los perfiles de usuario y permisos de acceso han sido creados y asignados correctamente. | Consultor Funcional - Andrea Osorio | 08-11-2025 | - 8 perfiles de seguridad creados  <br> - 42 usuarios asignados correctamente  <br> - Matriz de permisos por área validada  <br> - Acceso móvil configurado para supervisores | **Sí** |
-| II.3 | Las integraciones con otros sistemas (ERP, CRM) han sido desarrolladas, probadas y están activas en producción. | Desarrollo - Yeison Gonzales | 12-11-2025 | - Integración con SAP Business One activa  <br> - Sincronización clientes/ventas cada 30 min  <br> - API REST configurada para futuras integraciones  <br> - Webhooks para notificaciones en tiempo real | **Sí** |
-| II.4 | Los reportes personalizados críticos han sido migrados y verificados. | Usuarios Clave - Andrea Osorio | 15-11-2025 | - COMPLETADO: 18 de 20 reportes críticos  <br> - PENDIENTE: Reporte eficiencia por turno (85%)  <br> - PENDIENTE: Análisis consumo insumos (90%)  <br> - FECHA ESTIMADA: 18-11-2025 | **No** |
-| II.5 | El proceso de facturación/contabilidad ha sido verificado con transacciones de prueba. | Contabilidad - Andrea Osorio | 10-11-2025 | - 150 transacciones de prueba validadas  <br> - Asientos contables generados automáticamente  <br> - Conciliación bancaria funcionando  <br> - Impuestos configurados según normativa local | **Sí** |
-| II.6 | Se ha completado la Prueba de Aceptación de Usuario (UAT) y ha sido firmada por los usuarios clave. | Gerente de Proyecto - Andrea Osorio | 18-11-2025 | - UAT firmada el 18-11-2025  <br> - 95% de casos de prueba aprobados  <br> - 42 usuarios participaron en validación  <br> - 8 observaciones menores en proceso de cierre | **Sí** |
+| II.1 | Se han configurado todos los parámetros y catálogos maestros del sistema. | Consultor Funcional - Yeison Gonzales | 05-11-2025 | - 18 catálogos maestros configurados  <br> - 3 tipos de lavado y planchado parametrizados  <br> - 10 productos de lavandería cargados  <br> - Matriz de precios por tipo de cliente actualizada | **Sí** |
+| II.2 | Todos los perfiles de usuario y permisos de acceso han sido creados y asignados correctamente. | Consultor Funcional - Andrea Osorio | 08-11-2025 | - 3 perfiles de seguridad creados  <br> - 10 usuarios asignados correctamente  <br> - Matriz de permisos por área validada  <br> - Acceso móvil configurado para supervisores | **Sí** |
+| II.3 | Las integraciones con otros sistemas (ERP, CRM) han sido desarrolladas, probadas y están activas en producción. | Desarrollo - Yeison Gonzales | 12-11-2025 | - Integración con SAP Business One activa  <br> - Sincronización clientes/ventas cada 4 hor  <br> - API REST configurada para futuras integraciones  <br> - Webhooks para notificaciones en tiempo real | **Sí** |
+| II.4 | Los reportes personalizados críticos han sido migrados y verificados. | Usuarios Clave - Andrea Osorio | 15-11-2025 | - COMPLETADO: 18 de 20 reportes críticos  <br> - PENDIENTE: Reporte eficiencia por turno (50%)  <br> - PENDIENTE: Análisis consumo insumos (70%)  <br> - FECHA ESTIMADA: 18-12-2025 | **No** |
+| II.5 | El proceso de facturación/contabilidad ha sido verificado con transacciones de prueba. | Contabilidad - Andrea Osorio | 18-12-2025 | - 150 transacciones de prueba validadas  <br> - Asientos contables generados automáticamente  <br> - Conciliación bancaria funcionando  <br> - Impuestos configurados según normativa local | **Sí** |
+| II.6 | Se ha completado la Prueba de Aceptación de Usuario (UAT) y ha sido firmada por los usuarios clave. | Gerente de Proyecto - Andrea Osorio | 18-11-2025 | - UAT firmada el 18-11-2025  <br> - 50% de casos de prueba aprobados  <br> - 10 usuarios participaron en validación  <br> - 8 observaciones menores en proceso de cierre | **Sí** |
 
 ## 3 Checklist de la FASE DE MIGRACIÓN Y DATOS
 
@@ -94,8 +94,8 @@ Confirmar que los datos antiguos se han trasladado de forma correcta y completa 
 
 | ID   | Tarea de Verificación | Responsable | Fecha Límite | Observaciones | Completado |
 |------|------------------------|-------------|---------------|----------------|-------------|
-| 1.1 | Los datos maestros (Clientes, Proveedores, Productos) han sido limpiados y aprobados para migración. | Usuarios Clave - Yeison Gonzalez | 05-11-2025 | - 2,580 clientes validados y depurados  <br> - 72 proveedores actualizados  <br> - 45 productos/servicios homologados  <br> - 3% de datos duplicados eliminados | **Sí** |
-| 1.2 | El plan de migración de datos históricos (si aplica) ha sido ejecutado exitosamente en el ambiente de prueba | DBA - Yeison Gonzales | 08-11-2025 | - 3 simulaciones completas exitosas  <br> - 68,500 transacciones históricas migradas  <br> - Tiempo promedio migración: 3.8 horas  <br> - 0.2% de errores corregidos | **Sí** |
+| 1.1 | Los datos maestros (Clientes, Proveedores, Productos) han sido limpiados y aprobados para migración. | Usuarios Clave - Yeison Gonzalez | 05-11-2025 | - 10 clientes validados y depurados  <br> - 2 proveedores actualizados  <br> - 19 productos/servicios homologados  <br> - 3% de datos duplicados eliminados | **Sí** |
+| 1.2 | El plan de migración de datos históricos (si aplica) ha sido ejecutado exitosamente en el ambiente de prueba | DBA - Yeison Gonzales | 08-11-2025 | - 3 simulaciones completas exitosas  <br> - 10 transacciones históricas migradas  <br> - Tiempo promedio migración: 3.8 horas  <br> - 0.2% de errores corregidos | **Sí** |
 | 1.3 | La migración final de datos maestros se ha ejecutado en el ambiente de producción | DBA - Yeison Gonzales | 10-11-2025 | - Migración completada en 4.2 horas  <br> - 100% de datos maestros transferidos  <br> - Backup pre-migración verificado  <br> - Log de migración sin errores críticos | **Sí** |
 | 1.4 | Se ha verificado la integridad de los datos migrados (conciliación de saldos y registros clave) | Contabilidad/Finanzas - Andrea | 12-11-2025 | - Saldos contables conciliados 100%  <br> - 0 discrepancias en cuentas por cobrar ($245,680)  <br> - Inventario inicial validado: $158,450  <br> - Clientes activos: 2,450 concordantes | **Sí** |
 | 1.5 | Se ha establecido la fecha de "corte" del sistema antiguo y la comunicación a todos los usuarios. | Gerente de Proyecto - Andrea | 14-11-2025 | - Corte establecido: 15-11-2025 18:00  <br> - Comunicado oficial enviado a 45 usuarios  <br> - Sistema antiguo en modo consulta hasta 30-11-2025  <br> - Procedimiento de contingencia documentado | **Sí** |
@@ -108,8 +108,8 @@ Verificar el conocimiento de los usuarios y la preparación del equipo de soport
 | ID   | Tarea de Verificación | Responsable | Fecha Límite | Observaciones | Completado |
 |------|------------------------|-------------|---------------|----------------|-------------|
 | 1.1 | La capacitación a todos los usuarios finales ha sido completada (asistencia > 90%). | Capacitación - Andrea | 08-11-2025 | - 45 usuarios capacitados (100% asistencia)  <br> - 12 sesiones por área realizadas  <br> - Evaluación práctica: 92% aprobación  <br> - 8 "Súper Usuarios" certificados | **Sí** |
-| 1.2 | Los manuales de usuario y documentación de procesos están disponibles y distribuidos. | Capacitación - Andrea | 10-11-2025 | - 6 manuales por área distribuidos  <br> - Documentación disponible en intranet  <br> - 45 procedimientos actualizados  <br> - Videos tutoriales creados (15 videos) | **Sí** |
-| 1.3 | El equipo de soporte post-implementación ha sido entrenado en el nuevo sistema y en el manejo de incidencias. | IT / Proveedor - Yeison | 12-11-2025 | - 8 técnicos de soporte capacitados  <br> - Matriz de escalamiento definida  <br> - SLA: 2 horas críticas, 8 horas medias  <br> - Base de conocimiento con 120 soluciones | **Sí** |
+| 1.2 | Los manuales de usuario y documentación de procesos están disponibles y distribuidos. | Capacitación - Andrea | 10-11-2025 | - 6 manuales por área distribuidos  <br> - Documentación disponible en intranet  <br> - 15 procedimientos actualizados  <br> - Videos tutoriales creados (1 videos) | **Sí** |
+| 1.3 | El equipo de soporte post-implementación ha sido entrenado en el nuevo sistema y en el manejo de incidencias. | IT / Proveedor - Yeison | 12-11-2025 | - 1técnicos de soporte capacitados  <br> - Matriz de escalamiento definida  <br> - SLA: 2 horas críticas, 8 horas medias  <br> - Base de conocimiento con 120 soluciones | **Sí** |
 | 1.4 | Se ha comunicado el procedimiento de "Reporte de Errores" y el canal de soporte para el Go-Live. | Gerente de Proyecto - Andrea | 13-11-2025 | - Portal de tickets: [helpdesk.megalavado.com](http://helpdesk.megalavado.com)  <br> - Línea directa: 01-800-MEGALAVADO  <br> - Email: soporte@megalavado.com  <br> - App móvil para reportes disponible | **Sí** |
 | 1.5 | Se ha firmado la aprobación final de la CHECKLIST DE IMPLANTACIÓN por parte de la Gerencia. | Comité Directivo - Andrea | 14-11-2025 | - Aprobación firmada por Director General  <br> - Visto bueno de Gerencia Operativa  <br> - Autorización para Go-Live concedida  <br> - Acta de aprobación archivada | **Sí** |
 
@@ -140,5 +140,5 @@ Registrar las tareas críticas de monitoreo y validación que deben realizarse i
 
 ---
 
->  Recomendación: Registrar observaciones adicionales en el acta de cierre y actualizar la base de conocimiento con los aprendizajes obtenidos durante el monitoreo inicial.
+
 
