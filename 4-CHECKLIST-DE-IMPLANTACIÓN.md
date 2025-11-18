@@ -113,7 +113,7 @@ Verificar el conocimiento de los usuarios y la preparación del equipo de soport
 | 1.4 | Se ha comunicado el procedimiento de "Reporte de Errores" y el canal de soporte para el Go-Live. | Gerente de Proyecto - Andrea | 13-11-2025 | - Portal de tickets: [helpdesk.megalavado.com](http://helpdesk.megalavado.com)  <br> - Línea directa: 01-800-MEGALAVADO  <br> - Email: soporte@megalavado.com  <br> - App móvil para reportes disponible | **Sí** |
 | 1.5 | Se ha firmado la aprobación final de la CHECKLIST DE IMPLANTACIÓN por parte de la Gerencia. | Comité Directivo - Andrea | 14-11-2025 | - Aprobación firmada por Director General  <br> - Visto bueno de Gerencia Operativa  <br> - Autorización para Go-Live concedida  <br> - Acta de aprobación archivada | **Sí** |
 
-# 🚀 V. Cierre del Go-Live y Monitoreo Inicial
+# 5 Cierre del Go-Live y Monitoreo Inicial
 
 **Propósito:**  
 Registrar las tareas críticas de monitoreo y validación que deben realizarse inmediatamente después de la puesta en marcha del sistema.
