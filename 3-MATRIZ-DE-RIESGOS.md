@@ -11,7 +11,7 @@
 Documentar los riesgos potenciales identificados en la implementación del proyecto y establecer las estrategias de mitigación que Megalavado SAS aplicará para garantizar el éxito del mismo.
 
 
-## Leyenda de Calificación
+## Calificación
 
 ### PROBABILIDAD (P)
 
@@ -38,7 +38,7 @@ Documentar los riesgos potenciales identificados en la implementación del proye
 | 7–9       | Alto             | 🔴 Rojo | Atención inmediata |
 
 
-##  Matriz de Riesgos Detallada
+##  Matriz de Riesgos
 
 | ID   | Riesgo Identificado | Causa/Fuente Potencial | P | I | NR | Estrategia | Plan de Mitigación | Responsable | Estado |
 |------|----------------------|-------------------------|---|---|----|------------|---------------------|-------------|--------|
