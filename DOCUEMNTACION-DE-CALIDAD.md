@@ -48,7 +48,7 @@ Los procesos de verificación de calidad incluyen:
 - Retroalimentación continua de usuarios y técnicos.
 
 ## Diagrama de Flujo – Proceso de Calidad Megalavado SAS
-
+<img width="633" height="864" alt="Diagrama" src="https://github.com/user-attachments/assets/6be3cdf1-7951-4d37-8961-68e450e85eef" />
 
 ### Documentación de Calidad – Sistema de Agendamiento Web y Móvil  
 **MEGALAVADO SAS**
