@@ -8,7 +8,7 @@ En el proyecto, se desarrollará un sistema de información integral para una em
 ###OBJETIVO 
 
 ##GENERAL
-Crear, diseñar y desarrollar un sistema de información integral que permita a la empresa optimizar sus procesos co n los   clientes mediante la asignación de  agendamiento  para su servicio  requerido.
+Crear, diseñar y desarrollar un sistema de información integral que permita a la empresa optimizar sus procesos con los   clientes mediante la asignación de  agendamiento  para su servicio  requerido.
 
 ##ESPECIFICOS
 
